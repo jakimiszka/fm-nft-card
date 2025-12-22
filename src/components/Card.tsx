@@ -20,7 +20,7 @@ export const Card = () => {
                 <div className="card--content__details flex f-row r-space-between">
                     <div className="card--content__details__price flex f-row v-center">
                         <img src={ethIcon} alt="Ethereum Icon"/>
-                        <span>0.041 ETH</span>
+                        <span>0.051 ETH</span>
                     </div>
                     <div className="card--content__details__time flex f-row v-center">
                         <img src={clockIcon} alt="Clock Icon" />
